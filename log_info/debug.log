@@ -1,0 +1,362 @@
+2026-11-04 13:51:19,831 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 13:51:41,152 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 13:54:41,681 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 13:57:02,181 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 14:00:03,923 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 14:06:05,579 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 14:25:53,045 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 14:26:11,176 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=394f8a7a-fc6c-48d8-97c1-d8d840e84225, device_id=c2bf2b40-cc58-4d48-9771-9a44b189b368
+2026-11-04 14:29:01,917 - __main__ - DEBUG - Fetching historical synthetic data with filters: service_id=f9a8b7c6-d5e4-4321-9876-0a1b2c3d4e5f, device_id=
+2026-11-04 15:01:47,795 - __main__ - DEBUG - Fetching live synthetic data.
+2026-11-04 15:01:47,796 - __main__ - DEBUG - Retrieved real CPU usage: 66.7
+2026-11-04 15:03:38,349 - __main__ - DEBUG - Fetching live synthetic data.
+2026-11-04 15:03:38,350 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:03:38,350 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,739 - __main__ - DEBUG - Fetching live synthetic data.
+2026-11-04 15:04:54,741 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,741 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,742 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,742 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,742 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,743 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,743 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,743 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,744 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,744 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,745 - __main__ - DEBUG - Fetching historical synthetic data.
+2026-11-04 15:04:54,750 - __main__ - DEBUG - Retrieved real CPU usage: 30.0
+2026-11-04 15:04:54,750 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,751 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,751 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,751 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,752 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,752 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,753 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,753 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,754 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,755 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,756 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,756 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,758 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,760 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,764 - __main__ - DEBUG - Generating synthetic chunk: 2026-11-02 00:00:00.000000+0000 to 2026-11-02 23:59:59.000000+0000
+2026-11-04 15:04:54,768 - __main__ - DEBUG - Retrieved real CPU usage: 12.1
+2026-11-04 15:04:54,768 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,768 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,768 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,768 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 15:04:54,770 - __main__ - DEBUG - Retrieved real CPU usage: 0.0
+2026-11-04 15:04:54,771 - __main__ - DEBUG - psutil not available or returned 0.0, generating random CPU usage value.
+2026-11-04 17:40:40,126 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 1
+2026-11-04 17:44:57,586 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-11-04 17:46:51,571 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-11-04 17:48:34,025 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-11-04 17:49:56,042 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-11-04 17:51:53,846 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-11-04 17:52:09,789 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 4
+2026-11-04 17:52:09,875 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:04:59,527 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:04:59,570 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 2 rows.
+2026-11-04 20:05:53,043 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:05:53,208 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 3 rows.
+2026-11-04 20:06:53,045 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:06:53,181 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 4 rows.
+2026-11-04 20:07:53,000 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:07:53,054 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 5 rows.
+2026-11-04 20:08:53,063 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:08:53,291 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 6 rows.
+2026-11-04 20:09:53,029 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:09:53,233 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 7 rows.
+2026-11-04 20:10:53,073 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:10:53,162 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 7 rows.
+2026-11-04 20:11:53,089 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:11:53,176 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 8 rows.
+2026-11-04 20:12:53,089 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:12:53,275 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:13:53,060 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:13:53,233 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:14:53,008 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:14:53,196 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:15:53,204 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:15:53,312 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:16:53,066 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:16:53,249 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:17:53,086 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:17:53,181 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:18:53,138 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:18:53,250 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:19:53,116 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:19:53,209 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:20:53,187 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:20:53,362 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:21:53,056 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:21:53,100 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:22:53,115 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:22:53,222 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:23:53,047 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:23:53,154 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:24:53,105 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:24:53,193 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:25:53,089 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:25:53,179 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:26:53,039 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:26:53,133 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:27:53,203 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:27:53,318 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:28:53,030 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:28:53,133 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:29:53,067 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:29:53,141 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 20:30:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:30:53,194 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:31:53,235 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:31:53,345 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:32:53,072 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:32:53,171 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:33:53,098 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:33:53,213 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:34:53,087 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:34:53,338 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:35:53,094 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:35:53,204 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:36:53,112 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:36:53,221 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:37:53,179 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:37:53,358 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:38:53,090 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:38:53,201 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:39:53,200 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:39:53,290 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:40:53,060 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:40:53,175 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:41:53,107 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:41:53,191 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:42:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:42:53,201 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:43:53,062 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:43:53,170 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:44:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:44:53,208 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:45:53,054 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:45:53,193 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:46:53,240 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:46:53,337 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:47:53,072 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:47:53,174 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:48:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:48:53,212 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:49:53,072 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:49:53,169 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:50:53,071 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:50:53,176 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:51:53,120 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:51:53,239 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:52:53,055 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:52:53,154 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:53:53,136 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:53:53,343 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:54:53,027 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:54:53,130 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:55:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:55:53,225 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:56:53,102 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:56:53,257 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:57:53,151 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:57:53,310 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:58:53,124 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:58:53,275 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 20:59:53,141 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 20:59:53,299 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:00:53,084 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:00:53,197 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:01:53,083 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:01:53,214 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:02:53,107 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:02:53,238 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:03:53,030 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:03:53,139 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:04:53,177 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:04:53,340 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:05:53,124 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:05:53,285 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:06:53,178 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:06:53,358 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:07:53,116 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:07:53,324 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:08:53,112 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:08:53,314 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:09:53,132 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:09:53,299 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:10:53,123 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:10:53,294 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:11:53,111 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:11:53,263 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:12:53,145 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:12:53,260 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:13:53,099 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:13:53,204 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:14:53,128 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:14:53,328 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:15:53,179 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:15:53,658 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:16:53,159 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:16:53,285 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:17:53,135 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:17:53,336 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:18:53,074 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:18:53,205 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:19:53,318 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:19:53,470 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:20:53,142 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:20:53,265 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:21:53,074 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:21:53,198 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:22:53,148 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:22:53,274 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:23:53,122 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:23:53,246 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:24:53,283 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:24:53,402 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:25:53,112 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:25:53,217 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:26:53,070 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:26:53,178 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:27:53,027 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:27:53,125 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:28:53,060 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:28:53,154 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:29:53,097 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:29:53,260 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-11-04 21:30:53,023 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:30:53,063 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:31:53,125 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:31:53,321 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:32:53,046 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:32:53,175 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:33:53,070 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:33:53,150 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:34:53,047 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:34:53,129 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:35:53,102 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:35:53,201 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:36:53,010 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:36:53,058 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:37:52,993 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:37:53,026 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:38:53,074 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:38:53,167 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:39:53,151 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:39:53,398 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:40:53,056 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:40:53,186 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:41:53,028 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:41:53,110 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:42:53,064 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:42:53,180 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:43:53,030 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:43:53,121 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:44:53,030 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:44:53,120 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:45:53,114 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:45:53,257 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:46:53,000 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:46:53,044 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:47:53,068 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:47:53,150 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:48:53,005 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:48:53,128 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:49:53,016 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:49:53,120 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:50:53,045 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:50:53,138 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:51:52,982 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:51:53,040 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:52:53,040 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:52:53,141 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:53:53,114 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:53:53,289 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:54:53,006 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:54:53,098 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:55:53,122 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:55:53,397 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:56:53,059 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:56:53,218 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:57:53,512 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:57:53,799 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:58:53,161 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:58:53,485 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 21:59:53,048 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 21:59:53,133 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:00:53,217 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:00:53,517 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:01:53,037 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:01:53,115 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:02:53,091 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:02:53,186 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:03:53,177 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:03:53,384 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:04:53,019 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:04:53,073 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:05:53,072 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:05:53,178 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:06:53,056 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:06:53,133 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:07:53,070 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:07:53,171 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:08:53,155 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:08:53,427 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:09:54,452 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:09:54,792 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:10:53,050 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:10:53,181 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:11:53,030 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:11:53,154 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:12:53,038 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:12:53,073 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:13:53,060 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:13:53,179 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:14:53,080 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:14:53,199 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:15:53,063 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:15:53,128 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:16:53,028 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:16:53,100 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:17:53,106 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:17:53,224 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:18:53,148 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:18:53,352 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-11-04 22:19:53,185 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-11-04 22:19:53,514 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 20:48:56,440 - src.pipelines.training_pipeline - DEBUG - list of unique devices found in data : ['a1b2c3d4-e5f6-4a7b-8c9d-0123456789ab']
+2026-12-21 20:49:23,075 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:49:23,125 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 3 rows.
+2026-12-21 20:50:20,883 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:50:21,143 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 4 rows.
+2026-12-21 20:51:20,690 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:51:20,964 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 5 rows.
+2026-12-21 20:52:20,660 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:52:20,893 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 6 rows.
+2026-12-21 20:53:20,648 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:53:21,010 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 7 rows.
+2026-12-21 20:54:20,688 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:54:21,141 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 8 rows.
+2026-12-21 20:55:20,687 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:55:20,899 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 9 rows.
+2026-12-21 20:56:20,573 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:56:20,645 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 20:57:20,583 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:57:20,618 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 20:58:20,594 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:58:20,624 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 20:59:20,572 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 20:59:20,611 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 21:00:20,662 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 21:00:20,949 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 21:01:20,666 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 21:01:20,882 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 21:02:21,264 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 21:02:21,954 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 21:03:20,826 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 21:03:21,591 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.
+2026-12-21 21:04:20,683 - src.components.rules_engine - DEBUG - [Rules Engine] Max consecutive hits detected in this window: 0
+2026-12-21 21:04:20,876 - src.pipelines.prediction_pipeline - DEBUG - [AI Engine] Forecast generation successful. Produced 10 rows.

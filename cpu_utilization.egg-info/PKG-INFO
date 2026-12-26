@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: cpu_utilization
+Version: 1.0
+Home-page: 
+Author: Aman Kumar Srivastav
+Author-email: amankumarsrivastav@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.10
+Requires-Dist: matplotlib
+Requires-Dist: ipykernel
+Requires-Dist: gunicorn
+Requires-Dist: requests
+Requires-Dist: fastapi
+Requires-Dist: prophet==1.2.0
+Requires-Dist: python-dotenv
+Requires-Dist: cassandra-driver
+Requires-Dist: tensorflow==2.20.0
+Requires-Dist: scikit-optimize
+Requires-Dist: concurrent_log_handler
+Requires-Dist: psutil
+Requires-Dist: uvicorn
+Requires-Dist: seaborn
+Requires-Dist: apscheduler
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python

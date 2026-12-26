@@ -1,0 +1,36 @@
+2026-07-15 11:43:57,262 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 32405
+2026-07-15 11:44:07,907 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 25582
+2026-07-15 11:44:20,250 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28926
+2026-07-15 11:44:29,506 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28800
+2026-07-15 11:44:36,843 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28783
+2026-07-15 11:44:42,729 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 26680
+2026-07-15 11:44:45,108 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 33859
+2026-07-15 11:44:48,045 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 33546
+2026-07-15 11:44:51,694 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 34443
+2026-07-15 11:44:52,994 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 3736
+2026-07-15 11:44:52,998 - src.utils.cassandra_utils - INFO - Total raw records fetched in chunks: 276760
+2026-07-15 12:18:35,657 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 32405
+2026-07-15 12:18:38,651 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 25582
+2026-07-15 12:18:42,351 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28926
+2026-07-15 12:18:45,116 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28800
+2026-07-15 12:18:47,929 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 28783
+2026-07-15 12:18:50,435 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 26680
+2026-07-15 12:18:53,505 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 33859
+2026-07-15 12:18:56,678 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 33546
+2026-07-15 12:18:59,760 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 34443
+2026-07-15 12:19:00,924 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 3736
+2026-07-15 12:19:00,929 - src.utils.cassandra_utils - INFO - Total raw records fetched in chunks: 276760
+2026-07-28 23:32:31,768 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:33:17,829 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:35:55,989 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:36:22,791 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:36:33,143 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:36:46,695 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-28 23:38:01,908 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-07-29 00:01:42,846 - src.utils.cassandra_utils - INFO - [A1] Total raw records fetched: 24
+2026-08-06 14:36:38,410 - src.utils.ikon_apis - INFO - Sending POST request to IKON service
+2026-08-06 15:05:10,649 - src.utils.ikon_apis - INFO - Sending POST request to IKON service
+2026-08-06 15:16:46,801 - src.utils.ikon_apis - INFO - Sending POST request to IKON service
+2026-08-06 15:52:20,699 - src.utils.ikon_apis - INFO - Sending POST request to IKON service
+2026-08-06 15:52:21,434 - src.utils.ikon_apis - INFO - Successfully fetched instances for process: Alert Configuration
+2026-08-06 16:52:33,869 - src.utils.ikon_apis - INFO - Sending POST request to IKON service

@@ -1,0 +1,33 @@
+2026-11-04 17:51:53,504 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,508 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,508 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,504 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,508 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,508 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,537 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,548 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,569 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,571 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,576 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,571 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,789 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,791 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,795 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,795 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,802 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:51:53,827 - src.pipelines.training_pipeline - ERROR - Error occurred while evaluating parameters: Less data than horizon.
+2026-11-04 17:54:51,299 - src.components.anomaly_functions - ERROR - Cassandra query failed for table alerts_c2bf2b40cc584d4897719a44b189b368 with query: 
+        SELECT timestamp, device_id, client_id, service_id, cpu_usage, alarm_name, severity, acknowledged
+        FROM cpu_prediction."alerts_c2bf2b40cc584d4897719a44b189b368"
+        WHERE service_id = %s AND device_id = %s AND severity IN ('normal') AND timestamp >= %s AND timestamp <= %s
+        LIMIT %s ALLOW FILTERING;
+    . Error: Error from server: code=2200 [Invalid query] message="table alerts_c2bf2b40cc584d4897719a44b189b368 does not exist"
+2026-11-04 17:57:14,139 - src.components.anomaly_functions - ERROR - Failed to fetch latest states: Error from server: code=2200 [Invalid query] message="table alerts_c2bf2b40cc584d4897719a44b189b368 does not exist"
+2026-11-09 20:25:03,535 - src.components.anomaly_functions - ERROR - Cassandra query failed for table alerts_c2bf2b40cc584d4897719a44b189b368 with query: 
+        SELECT timestamp, device_id, client_id, service_id, cpu_usage, alarm_name, severity, acknowledged
+        FROM cpu_prediction."alerts_c2bf2b40cc584d4897719a44b189b368"
+        WHERE service_id = %s AND severity IN ('warning', 'critical')
+        LIMIT %s ALLOW FILTERING;
+    . Error: Error from server: code=2200 [Invalid query] message="table alerts_c2bf2b40cc584d4897719a44b189b368 does not exist"
+2026-11-09 20:59:56,188 - src.components.anomaly_functions - ERROR - Failed to fetch latest states: Error from server: code=2200 [Invalid query] message="table alerts_c2bf2b40cc584d4897719a44b189b368 does not exist"
+2026-11-09 20:59:56,281 - src.components.anomaly_functions - ERROR - Failed to fetch latest states: Error from server: code=2200 [Invalid query] message="table alerts_c2bf2b40cc584d4897719a44b189b368 does not exist"

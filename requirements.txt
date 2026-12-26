@@ -1,0 +1,17 @@
+matplotlib
+ipykernel
+gunicorn
+uvicorn
+requests
+fastapi
+prophet==1.2.0
+python-dotenv
+cassandra-driver
+tensorflow==2.20.0
+scikit-optimize
+concurrent_log_handler
+psutil
+seaborn
+apscheduler
+
+-e .

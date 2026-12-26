@@ -1,0 +1,14 @@
+services:
+  cpu_prediction:
+    image: cassandra:5.0
+    container_name: cpu_prediction
+    ports:
+      - "9042:9042"
+    volumes:
+      - cpu_prediction_volume:/var/lib/cassandra
+    environment:
+      - CASSANDRA_START_RPC=true
+      - CASSANDRA_CLUSTER_NAME=cpu_prediction
+
+volumes:
+  cpu_prediction_volume:
